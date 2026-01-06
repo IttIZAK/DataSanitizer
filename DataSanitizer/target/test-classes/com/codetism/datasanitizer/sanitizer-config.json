@@ -1,0 +1,11 @@
+{
+  "failOnUnknownType": false,
+  "applyToArrays": true,
+  "rules": [
+    { "selector": "password", "type": "remove" },
+    { "selector": "phone", "type": "fixedMarker", "params": { "marker": "XXXXXXXXXX" } },
+    { "selector": "idCard", "type": "partialReveal", "params": { "prefix": 4, "suffix": 0, "maskChar": "X" } },
+
+    { "selector": "users.phone", "type": "fixedMarker", "params": { "marker": "XXXXXXXXXX" } }
+  ]
+}
